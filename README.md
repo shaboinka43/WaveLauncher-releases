@@ -1,8 +1,8 @@
 # WaveLauncher
 
 A minimal, lightweight home screen (launcher) for Android TV and Google TV. You get your apps in one row or three, a menu
-for everything else, an animated colour-wave background, and OLED burn-in protection. No ads, no tracking, and no
-accounts. The app is about 80 KB.
+for everything else, animated backgrounds (waves, neon, aurora, lava lamp), optional weather, and OLED burn-in protection. No ads, no tracking, and no
+accounts. The app is about 130 KB.
 
 **Download:** [Releases > Latest](../../releases/latest), file `WaveLauncher.apk`.
 Already installed (v1.12 or newer)? On the TV press **Up twice quickly > Check for updates**.
@@ -21,8 +21,7 @@ Already installed (v1.12 or newer)? On the TV press **Up twice quickly > Check f
 
 *Screenshots from an NVIDIA Shield TV. App banners belong to their owners and come from the apps installed on the TV.*
 
-## Coming in the next update
-These are built and being tested on our own TVs; they are **not in the current release yet**.
+## New in 1.19
 
 **New backgrounds: Aurora and Lava lamp.** Northern lights rippling across a starry sky, and glossy blobs that slowly rise,
 merge and split. Both drift slowly through their colour sets, or you can pick one set and keep it.
@@ -56,23 +55,25 @@ merge and split. Both drift slowly through their colour sets, or you can pick on
 ![Weather next to the clock](screenshots/weather-classic.png)
 ![ZIP code entry made for a TV remote](screenshots/weather-zip-code.png)
 
-**Also coming:**
+**Also new:**
 - **Grid Revolver:** the clock corner now matches Slide, with the network icon back under the date and weather beside it.
 - **Settings pages:** these loop around, so Down on the last row goes back to the first.
 
 ![Grid Revolver with the Lava lamp background and weather](screenshots/grid-revolver-weather-lava.png)
 
-*Weather screenshots use ZIP code 10001 (New York) as an example. The "Coming in the next update" screenshots are from a Sony BRAVIA (Android 9).*
+*Weather screenshots use ZIP code 10001 (New York) as an example. The "New in 1.19" screenshots are from a Sony BRAVIA (Android 9).*
 
 ## What it does
 - **Two home layouts** (Wave settings > Layout):
   - **Slide** (default): one row of large app tiles.
   - **Grid Revolver**: three rows on a turning drum. The row you are on sits in the middle, shown larger.
 - **All-apps menu** for every installed app, where you can also pin apps to the home screen.
-- **Animated colour-wave background** that loops seamlessly:
-  - **Classic** colours: 3 day palettes and 3 night palettes, changing every hour (day is 6:00 to 19:00).
-  - **Neon** colours: glowing strands on black.
+- **Four animated backgrounds** (Launcher tools > Background):
+  - **Classic waves**: 3 day palettes and 3 night palettes, changing every hour (day is 6:00 to 19:00).
+  - **Neon**: glowing strands on black.
+  - **Aurora** and **Lava lamp**: their colours blend slowly; the quality is picked automatically for your TV.
   - Or pick one palette and keep it.
+- **Weather next to the clock** (optional, by ZIP code).
 - **OLED care:**
   - The screen dims to about 8% after a few idle minutes.
   - Everything shifts a few pixels every minute.
@@ -113,9 +114,9 @@ favorites; your Slide row is never changed, so you can switch back at any time.
 - Changes are saved as you go.
 
 ### Launcher tools (Up twice quickly; in Grid Revolver it's in the all-apps menu)
-- Switch to another launcher, Android settings, Reset favorites, Check for updates.
+- **Background** (the picker), Switch to another launcher, Android settings, Reset favorites, Check for updates, **Weather**.
 - **Wave settings:**
-  - Animations, wave colours, clock format, dim time, icon size (Slide), Layout.
+  - Animations, clock format, dim time, icon size (Slide), Layout.
   - Optional usage access (see below).
 
 ## Install (about 5 minutes, needs a computer once)
