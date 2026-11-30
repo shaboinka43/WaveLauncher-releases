@@ -21,6 +21,49 @@ Already installed (v1.12 or newer)? On the TV press **Up twice quickly > Check f
 
 *Screenshots from an NVIDIA Shield TV. App banners belong to their owners and come from the apps installed on the TV.*
 
+## Coming in the next update
+These are built and being tested on our own TVs; they are **not in the current release yet**.
+
+**New backgrounds: Aurora and Lava lamp.** Northern lights rippling across a starry sky, and glossy blobs that slowly rise,
+merge and split. Both drift slowly through their colour sets, or you can pick one set and keep it.
+
+![Aurora background behind the home screen](screenshots/background-aurora.png)
+![Lava lamp background behind the home screen](screenshots/background-lava-lamp.png)
+
+**A Background picker** (Launcher tools > Background). Every background as a picture card:
+- ◀ ▶ previews it full screen.
+- OK keeps it, and Back puts the old one back.
+- ▼ chooses its colours.
+- Each card says whether it works on your TV: *Works on every TV*, *Smooth on this TV*, or *Not supported on this TV*.
+
+![Background picker: four cards with previews and a status on each](screenshots/background-picker.png)
+
+**Picked automatically for your TV.** The new backgrounds are drawn by the TV's graphics chip:
+- **A quick graphics test** (about 2 seconds, once per TV) picks the best quality your TV can run smoothly. It normally runs on
+  its own while the screen is dimmed, so you never wait.
+- **Weaker TVs** get a lighter version that looks the same.
+- **Backgrounds a TV can't run** are shown as not supported instead of running choppy.
+- **Testing again:** hold OK on any background in the picker.
+
+**Weather next to the clock** (Launcher tools > Weather, off until you turn it on):
+- **Location:** enter your ZIP code with the remote's number keys or the on-screen pad.
+- **What it shows:** the current temperature, the conditions, and today's high and low.
+- **Options:** °F or °C; full or compact.
+- **When it updates:** every 30 minutes, and only while the home screen is showing.
+- **Weather data** comes from [Open-Meteo](https://open-meteo.com/), which is free and needs no account. Only the ZIP code and the
+  place's coordinates are sent.
+
+![Weather next to the clock](screenshots/weather-classic.png)
+![ZIP code entry made for a TV remote](screenshots/weather-zip-code.png)
+
+**Also coming:**
+- **Grid Revolver:** the clock corner now matches Slide, with the network icon back under the date and weather beside it.
+- **Settings pages:** these loop around, so Down on the last row goes back to the first.
+
+![Grid Revolver with the Lava lamp background and weather](screenshots/grid-revolver-weather-lava.png)
+
+*Weather screenshots use ZIP code 10001 (New York) as an example. The "Coming in the next update" screenshots are from a Sony BRAVIA (Android 9).*
+
 ## What it does
 - **Two home layouts** (Wave settings > Layout):
   - **Slide** (default): one row of large app tiles.
