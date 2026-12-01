@@ -21,6 +21,12 @@ Already installed (v1.12 or newer)? On the TV press **Up twice quickly > Check f
 
 *Screenshots from an NVIDIA Shield TV. App banners belong to their owners and come from the apps installed on the TV.*
 
+## New in 1.21
+- **Smooth on older TVs.** On older Android TVs (for example a Sony BRAVIA on Android 9), every background now keeps moving while you
+  use the menus, with no freezing or stutter. Classic waves runs twice as smoothly (60 fps) and uses less than half the processor it did.
+- **Sharper Neon** with clean heart-monitor spikes, and the Background picker cards now show what each background really looks like.
+- **Reset favorites** now only resets the layout you are looking at (Slide or Grid Revolver).
+
 ## New in 1.19
 
 **New backgrounds: Aurora and Lava lamp.** Northern lights rippling across a starry sky, and glossy blobs that slowly rise,
