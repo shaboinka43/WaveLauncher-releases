@@ -1,7 +1,7 @@
 # WaveLauncher
 
 A minimal, lightweight home screen (launcher) for Android TV and Google TV. You get your apps in one row or three, a menu
-for everything else, animated backgrounds (waves, neon, aurora, lava lamp), optional weather, and OLED burn-in protection. No ads, no tracking, and no
+for everything else, animated backgrounds (waves, neon, aurora, lava lamp), a High contrast mode for low vision, optional weather, and OLED burn-in protection. No ads, no tracking, and no
 accounts. The app is about 130 KB.
 
 **Download:** [Releases > Latest](../../releases/latest), file `WaveLauncher.apk`.
@@ -20,6 +20,23 @@ Already installed (v1.12 or newer)? On the TV press **Up twice quickly > Check f
 ![All six Classic wave palettes](screenshots/all-six-wave-palettes.png)
 
 *Screenshots from an NVIDIA Shield TV. App banners belong to their owners and come from the apps installed on the TV.*
+
+## New in 1.22
+**High contrast**, a new choice in Launcher tools > Background, made for people with low vision:
+- **Plain black background** with nothing moving.
+- **The selected app is unmistakable:** it gets a thick bright ring with a thin black gap between the ring and the app, so the
+  ring stands out on light and dark apps alike. The app is shown larger and stays in the middle of the screen.
+- **The other apps are dimmed,** so only the selected one is bright.
+- **The app's name in large white letters** underneath, so you don't have to recognise it by its picture.
+- **Bold white clock and date.** In the all-apps menu, the selected line is filled with the ring colour and has black text.
+- **Ring colour:** press ▼ on the High contrast card to choose Cyan (the default), White, Lime green or Orange.
+- **Works on every TV,** in both Slide and Grid Revolver. It needs almost no processing, because nothing is animated.
+- **Going back:** choose any other background and the normal look returns.
+
+![High contrast: black background, the selected app in a thick cyan ring with its name underneath](screenshots/background-high-contrast.png)
+![High contrast all-apps menu: large bold text, the selected line filled cyan](screenshots/high-contrast-all-apps.png)
+
+*High contrast screenshots from a Sony BRAVIA (Android 9).*
 
 ## New in 1.21
 - **Smooth on older TVs.** On older Android TVs (for example a Sony BRAVIA on Android 9), every background now keeps moving while you
@@ -74,11 +91,12 @@ merge and split. Both drift slowly through their colour sets, or you can pick on
   - **Slide** (default): one row of large app tiles.
   - **Grid Revolver**: three rows on a turning drum. The row you are on sits in the middle, shown larger.
 - **All-apps menu** for every installed app, where you can also pin apps to the home screen.
-- **Four animated backgrounds** (Launcher tools > Background):
+- **Five backgrounds** (Launcher tools > Background):
   - **Classic waves**: 3 day palettes and 3 night palettes, changing every hour (day is 6:00 to 19:00).
   - **Neon**: glowing strands on black.
   - **Aurora** and **Lava lamp**: their colours blend slowly; the quality is picked automatically for your TV.
   - Or pick one palette and keep it.
+  - **High contrast** (not animated): plain black, a thick ring around the selected app, the others dimmed, and its name in large letters.
 - **Weather next to the clock** (optional, by ZIP code).
 - **OLED care:**
   - The screen dims to about 8% after a few idle minutes.
